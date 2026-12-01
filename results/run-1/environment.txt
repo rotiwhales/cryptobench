@@ -1,0 +1,9 @@
+CPU:          Apple M5
+Architecture: arm64
+Cores:        10 (perf: 4, efficiency: 6)
+Memory:       32 GB
+OS:           macOS 26.7.3
+Python:       Python 3.13.18
+cryptography: 50.0.2
+OpenSSL:      OpenSSL 4.0.3 29 Sep 2026
+Power:        Now drawing from 'AC Power'

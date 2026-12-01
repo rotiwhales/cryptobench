@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Scratch output from test runs (real results live in results/run-1 and results/run-2)
+results/test*/
