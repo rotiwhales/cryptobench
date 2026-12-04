@@ -7,3 +7,5 @@ Python:       Python 3.13.18
 cryptography: 50.0.2
 OpenSSL:      OpenSSL 4.0.3 29 Sep 2026
 Power:        Now drawing from 'AC Power'
+Low Power:    off
+Recorded:     2026-12-04 21:46 GMT
