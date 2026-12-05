@@ -53,8 +53,11 @@ def summarise(values):
 
 
 def sig(x, figures=3):
-    """Format x to 3 significant figures without scientific notation (e.g. 210, 1.90, 0.00842)."""
-    return format(Decimal(f"{x:.{figures}g}"), "f")
+    """Format x to 3 significant figures without scientific notation, keeping
+    trailing zeros (e.g. 2200, 31.0, 0.0200, 0.00842)."""
+    d = Decimal(f"{x:.{figures}g}")
+    decimals = max(0, figures - 1 - d.adjusted())
+    return f"{d:.{decimals}f}"
 
 
 def make_table(times, part, algs, ops, sizes=(0,)):
